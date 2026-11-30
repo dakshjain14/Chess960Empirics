@@ -1,0 +1,14 @@
+quantity,value,n
+games_collected,17177.0,
+games_excluded_before_any_test,2986.0,
+final_sample,14191.0,
+mean_opening_acpl_freestyle_classical,20.83565723282429,2568.0
+mean_opening_acpl_standard_classical,7.592978313754569,7884.0
+mean_opening_acpl_freestyle_rapid,28.664184258590097,4317.0
+mean_opening_acpl_standard_rapid,10.78040644453624,13606.0
+opening_error_rate_per_game_freestyle_classical,1.1750972762645915,1285.0
+opening_error_rate_per_game_standard_classical,0.17909690512430237,3942.0
+opening_error_ratio_chess960_over_standard_classical,6.5612371997663175,
+opening_error_rate_per_game_freestyle_rapid,1.9342592592592593,2160.0
+opening_error_rate_per_game_standard_rapid,0.36904761904761907,6804.0
+opening_error_ratio_chess960_over_standard_rapid,5.241218637992832,

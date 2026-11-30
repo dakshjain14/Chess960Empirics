@@ -1,0 +1,25 @@
+corpus,seed,player_name,rating,p_win_outright,p_first_or_tied
+freestyle,1,"Carlsen, Magnus",2819.0,0.1717,0.2548
+freestyle,2,"Nepomniachtchi, Ian",2758.0,0.0932,0.1477
+freestyle,3,"Caruana, Fabiano",2756.0,0.0857,0.1426
+freestyle,4,"Vachier-Lagrave, Maxime",2745.0,0.0817,0.1306
+freestyle,5,"Nakamura, Hikaru",2734.0,0.0657,0.1121
+freestyle,6,"Abdusattorov, Nodirbek",2732.0,0.0659,0.1116
+freestyle,7,"Rapport, Richard",2709.0,0.0509,0.0874
+freestyle,8,Erigaisi Arjun,2708.0,0.0537,0.0897
+freestyle,9,Praggnanandhaa R,2684.0,0.0371,0.0654
+freestyle,10,Gukesh D,2654.0,0.0242,0.0459
+freestyle,11,"Vidit, Santosh Gujrathi",2650.0,0.0247,0.0475
+freestyle,12,"Keymer, Vincent",2649.0,0.0249,0.0472
+standard,1,"Carlsen, Magnus",2819.0,0.2004,0.3031
+standard,2,"Nepomniachtchi, Ian",2758.0,0.0926,0.1558
+standard,3,"Caruana, Fabiano",2756.0,0.0895,0.1589
+standard,4,"Vachier-Lagrave, Maxime",2745.0,0.0823,0.1394
+standard,5,"Nakamura, Hikaru",2734.0,0.0729,0.1286
+standard,6,"Abdusattorov, Nodirbek",2732.0,0.064,0.1157
+standard,7,"Rapport, Richard",2709.0,0.0406,0.0772
+standard,8,Erigaisi Arjun,2708.0,0.0425,0.0792
+standard,9,Praggnanandhaa R,2684.0,0.0267,0.0562
+standard,10,Gukesh D,2654.0,0.0157,0.0324
+standard,11,"Vidit, Santosh Gujrathi",2650.0,0.014,0.0296
+standard,12,"Keymer, Vincent",2649.0,0.0179,0.0357

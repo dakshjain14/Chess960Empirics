@@ -4,7 +4,7 @@ strips draws out), and the win/draw/favorite-win shares, for each corpus,
 with the Chess960-minus-standard difference on each — underdog win rate
 alone doesn't separate a higher win share from a lower draw rate, so both
 are reported together. This is C4's figure data (`c5_outcomes.csv` ->
-Figure 2).
+outcomes by rating-gap bin).
 
 Run:  PYTHONPATH=. .venv-pipeline/bin/python pipeline/analysis/c5_bin_table.py
 """

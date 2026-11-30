@@ -1,0 +1,111 @@
+corpus,event,file,Structure,Structure_Rule,Structure_Confidence,n_players,n_games,n_rounds
+standard,15th LCC Super Rapid 2025,lichess_broadcast_2025-london-chess-classic-super-rapidplay_hMzl4zSJ_2025.12.07.pgn,unknown,no heuristic fired,low,236.0,680.0,10.0
+standard,15th London Classic Elite,lichess_broadcast_2025-london-chess-classic-elite_VGXtuWXw_2025.12.06.pgn,unknown,no heuristic fired,low,10.0,45.0,9.0
+standard,23rd Nancy Rapid 2025,lichess_broadcast_23e-festival-nancy-2025-rapide_0Gysd171_2025.03.02.pgn,unknown,no heuristic fired,low,54.0,72.0,9.0
+standard,24th OGD Rapid 2025,lichess_broadcast_ogd-rapid-2025_XXldNbo4_2025.03.16.pgn,unknown,no heuristic fired,low,53.0,177.0,7.0
+standard,36th Czech Rapid G1 2025,lichess_broadcast_czech-open-2025-g1_yHg608B6_2025.07.24.pgn,unknown,no heuristic fired,low,90.0,252.0,9.0
+standard,Asrian Mem Rapid 2025,lichess_broadcast_karen-asrian-memorial-2025_06vONeIJ_2025.11.30.pgn,unknown,no heuristic fired,low,10.0,45.0,9.0
+standard,Balaton Grand Rapid 2025,lichess_broadcast_balaton-grand-rapid-2025_Gav4Dsr8_2025.08.31.pgn,unknown,no heuristic fired,low,12.0,36.0,6.0
+standard,European Women Rapid 2026,lichess_broadcast_european-womens-rapid-blitz-chess-championship-2026-rapid_UKq7XmpI_2026.01.11.pgn,unknown,no heuristic fired,low,80.0,176.0,11.0
+standard,FIDE World Cup 2025 - Classical,FIDE_World_Cup_2025_Classical.pgn,unknown,no heuristic fired,low,206.0,412.0,16.0
+standard,Freedom24 Ladies Rapid,lichess_broadcast_freedom24-ladies-cup-rapid_NkGCbjFh_2025.12.18.pgn,unknown,no heuristic fired,low,6.0,30.0,10.0
+standard,Grand Prix PlusCity Rapid,lichess_broadcast_grand-prix-pluscity-rapid-tournament_b8my1im1_2025.05.30.pgn,unknown,no heuristic fired,low,,,
+standard,Rapid GP RUS TOP28,lichess_broadcast_2025-final-rapid-grand-prix-top-28-men_yFCADM9B_2025.11.30.pgn,unknown,no heuristic fired,low,14.0,91.0,13.0
+standard,Stepan Avagyan Mem 2025,lichess_broadcast_6th-stepan-avagyan-memorial_KzKJzWsc_2025.06.06.pgn,unknown,no heuristic fired,low,10.0,45.0,9.0
+standard,Tata Steel India Rapid,lichess_broadcast_tata-steel-india-rapid-blitz-2026-rapid-men_xtyLETc4_2026.01.09.pgn,unknown,no heuristic fired,low,10.0,45.0,9.0
+standard,Tata Steel India Rapid w,lichess_broadcast_tata-steel-india-rapid-blitz-2026-rapid-women_Sesxbw1B_2026.01.09.pgn,unknown,no heuristic fired,low,10.0,45.0,9.0
+standard,Ugra Cup Rapid 2025,lichess_broadcast_cup-of-ugra-2025_IlSO7CiG_2025.11.27.pgn,unknown,no heuristic fired,low,62.0,132.0,11.0
+standard,Vaganian Cup Rapid 2025,lichess_broadcast_rafael-vaganian-cup-2025-rapid_ILHHGxA9_2025.06.09.pgn,unknown,no heuristic fired,low,10.0,45.0,9.0
+standard,ch-HUN Rapid 2025,lichess_broadcast_hungarian-individual-rapid-championship-2025_ui0ehhJE_2025.07.20.pgn,unknown,no heuristic fired,low,122.0,216.0,9.0
+standard,ch-IND Rapid 2025,lichess_broadcast_india-national-rapid-chess-championship-2025-26_LLOauon5_2026.03.12.pgn,unknown,no heuristic fired,low,55.0,88.0,11.0
+freestyle,AccentusChess960Challengers-Biel.pgn,AccentusChess960Challengers-Biel.pgn,round-robin,"known event: Biel Challengers; structural check failed: 21 games, 11 players (expected ~55 single or ~110 double round-robin)",low,11.0,21.0,7.0
+freestyle,AccentusChess960Masters-Biel.pgn,AccentusChess960Masters-Biel.pgn,round-robin,"known event: Biel Masters; structural check failed: 21 games, 9 players (expected ~36 single or ~72 double round-robin)",low,9.0,21.0,7.0
+standard,Fujairah Global Superstars,lichess_broadcast_fujairah-global-2025-superstars_T2EAVYAW_2025.09.01.pgn,round-robin,"known event: Fujairah Global Superstars; structural check failed: 186 games, 44 players (expected ~946 single or ~1892 double round-robin)",low,44.0,186.0,9.0
+standard,Serbia Open 2025 Masters,lichess_broadcast_serbia-open-2025-masters_rsTXcdq5_2025.07.23.pgn,round-robin,"known event: Serbia Open Masters; structural check failed: 216 games, 115 players (expected ~6555 single or ~13110 double round-robin)",low,115.0,216.0,9.0
+standard,Shenzhen Nanshan 2025,lichess_broadcast_shenzhen-nanshan-masters-2025_tUuNuHh2_2025.12.15.pgn,round-robin,"known event: Shenzhen Nanshan; structural check failed: 53 games, 12 players (expected ~66 single or ~132 double round-robin)",low,12.0,53.0,7.0
+freestyle,ClutchChessLegends-Rapid.pgn,ClutchChessLegends-Rapid.pgn,other,known event: Clutch Chess (match play),medium,2.0,6.0,6.0
+freestyle,FideFreestyleWC2026F_25+10.pgn,FideFreestyleWC2026F_25+10.pgn,knockout,"filename KO (WC2026 RR/SF/F stage-suffix convention, 'F' inferred as Final, not an explicit token)",medium,8.0,13.0,4.0
+freestyle,Vegas5-6-7-8thPlace_10+10.pgn,Vegas5-6-7-8thPlace_10+10.pgn,knockout,"filename KO (placement-playoff pattern, not exact list token): '5-6-7-8thPlace'",medium,4.0,4.0,2.0
+standard,11th Gashimov Mem Rapid,lichess_broadcast_vugar-gashimov-memorial-2025-rapid_V0V6gr8l_2025.12.10.pgn,round-robin,known event: Gashimov Mem,medium,6.0,30.0,10.0
+standard,12th Sinquefield Cup,lichess_broadcast_gct-sinquefield-cup-2025-sinquefield-cup_09ZG4Ez5_2025.08.27.pgn,round-robin,known event: Sinquefield Cup,medium,10.0,45.0,9.0
+standard,13th Norway Chess 2025,lichess_broadcast_norway-chess-2025-open_PcsMbQ9J_2025.06.06.pgn,round-robin,known event: Norway Chess,medium,6.0,30.0,10.0
+standard,2025 Clutch Chess Champions Showdown,lichess_broadcast_2025-clutch-chess-champions-showdown_q193HT0B_2025.10.29.pgn,other,known event: Clutch Chess (match play),medium,4.0,36.0,18.0
+standard,22nd Karpov Int.,lichess_broadcast_22nd-karpov-international-chess-tournament_Gg7Ns0xU_2025.07.24.pgn,round-robin,known event: Karpov,medium,10.0,45.0,9.0
+standard,2nd Al-Beruniy Masters,lichess_broadcast_al-beruniy-2nd-international-chess-tournament-masters_BpwPRJGU_2025.02.11.pgn,round-robin,known event: Al-Beruniy Masters,medium,10.0,45.0,9.0
+standard,2nd UzChess Cup Masters,lichess_broadcast_2nd-uzchess-cup-masters_lucIoJ7L_2025.06.27.pgn,round-robin,known event: UzChess Cup Masters,medium,10.0,45.0,9.0
+standard,4th UZB President Masters,lichess_broadcast_iv-president-cup-uzbekistan-2025-masters_g90CzNCv_2025.12.12.pgn,round-robin,known event: UZB President Masters,medium,10.0,45.0,9.0
+standard,61st Rubinstein ALREH,lichess_broadcast_rubinstein-chess-festival-2025-alreh-gm-tournament_gnsNFiSR_2025.08.24.pgn,round-robin,known event: Rubinstein,medium,10.0,45.0,9.0
+standard,7th Prague Challengers,PragueChallengers2025-Classical.pgn,round-robin,known event: Prague Challengers,medium,10.0,45.0,9.0
+standard,7th Prague Masters 2025,lichess_broadcast_prague-international-chess-festival-2025-masters_wqRZKUbS_2025.03.07.pgn,round-robin,known event: Prague Masters,medium,10.0,45.0,9.0
+standard,87th Tata Steel Masters,lichess_broadcast_tata-steel-chess-2025-masters_jR0BiOwR_2025.02.02.pgn,round-robin,known event: Tata Steel Masters,medium,14.0,91.0,13.0
+standard,88th Tata Steel Masters,lichess_broadcast_tata-steel-chess-2026-masters_3COxSfdj_2026.02.01.pgn,round-robin,known event: Tata Steel Masters,medium,14.0,91.0,13.0
+standard,8th Salamanca Masters,lichess_broadcast_viii-festival-de-ajedrez-salamanca-cuna-del-ajedrez-moderno_vAaeqCWX_2025.10.25.pgn,round-robin,known event: Salamanca Masters,medium,6.0,30.0,10.0
+standard,96th ch-GER Masters 2025,lichess_broadcast_german-championship-masters-2025-open_8a1kZo0H_2025.05.23.pgn,round-robin,known event: ch-GER Masters,medium,10.0,45.0,9.0
+standard,Djerba Masters 2025,lichess_broadcast_djerba-international-chess-festival-2025-masters_A7VAc7lV_2025.02.23.pgn,round-robin,known event: Djerba Masters,medium,10.0,45.0,9.0
+standard,Jerusalem Masters 2025,lichess_broadcast_jerusalem-masters-2025-round-robin_SRPXCptM_2025.12.02.pgn,round-robin,known event: Jerusalem Masters,medium,12.0,66.0,11.0
+standard,KazChess Masters 2025,lichess_broadcast_kazchess-masters_qydFEaV3_2025.11.29.pgn,round-robin,known event: KazChess Masters,medium,10.0,45.0,9.0
+standard,Quantbox Chennai GM 2025,lichess_broadcast_chennai-grand-masters-2025-masters_AT6gq5Uq_2025.08.15.pgn,round-robin,known event: Chennai GM,medium,10.0,45.0,9.0
+standard,Saint Louis Rapid 2025,lichess_broadcast_gct-saint-louis-rapid-blitz-2025_78q4zb3p_2025.08.16.pgn,round-robin,known event: Saint Louis Rapid,medium,10.0,45.0,9.0
+standard,SuperUnited CRO Rapid 2025,lichess_broadcast_gct-2025-superunited-rapid-blitz-croatia_VI6SveX3_2025.07.06.pgn,round-robin,known event: SuperUnited,medium,10.0,45.0,9.0
+standard,Superbet POL Rapid 2025,lichess_broadcast_gct-2025-superbet-rapid-blitz-poland-rapid_xQJBshFO_2025.04.28.pgn,round-robin,known event: Superbet Rapid,medium,10.0,45.0,9.0
+standard,Superbet ROM Classic 2025,lichess_broadcast_gct-2025-superbet-classic-romania_xPpw1xOU_2025.05.16.pgn,round-robin,known event: Superbet Classic,medium,10.0,45.0,9.0
+standard,ch-USA 2025,lichess_broadcast_us-chess-championship-2025_d6Fe5GmG_2025.10.24.pgn,round-robin,known event: ch-USA,medium,12.0,72.0,11.0
+freestyle,2025-freestyle-chess-grand-slam-las-vegas-play-in-5th-8th-ko.pgn,2025-freestyle-chess-grand-slam-las-vegas-play-in-5th-8th-ko.pgn,knockout,filename/name token: 'KO',high,4.0,8.0,2.0
+freestyle,2025-freestyle-chess-grand-slam-paris-play-in-5th-8th-ko.pgn,2025-freestyle-chess-grand-slam-paris-play-in-5th-8th-ko.pgn,knockout,filename/name token: 'KO',high,4.0,8.0,2.0
+freestyle,2026-fide-freestyle-chess-world-championship-play-in-ko.pgn,2026-fide-freestyle-chess-world-championship-play-in-ko.pgn,knockout,filename/name token: 'KO',high,4.0,9.0,2.0
+freestyle,2026-fide-freestyle-chess-world-championship-play-in-swiss.pgn,2026-fide-freestyle-chess-world-championship-play-in-swiss.pgn,swiss,filename/name token: 'Swiss',high,104.0,332.0,9.0
+freestyle,Biel960Swiss.pgn,Biel960Swiss.pgn,swiss,filename/name token: 'Swiss',high,20.0,62.0,7.0
+freestyle,CapeTownKO_10+5.pgn,CapeTownKO_10+5.pgn,knockout,filename/name token: 'KO',high,4.0,2.0,1.0
+freestyle,CapeTownKO_30+15.pgn,CapeTownKO_30+15.pgn,knockout,filename/name token: 'KO',high,8.0,22.0,6.0
+freestyle,CapeTownRR_10+5.pgn,CapeTownRR_10+5.pgn,round-robin,filename/name token: 'RR',high,8.0,28.0,7.0
+freestyle,FideFreestyleWC2026RR_10+5.pgn,FideFreestyleWC2026RR_10+5.pgn,round-robin,filename/name token: 'RR',high,8.0,28.0,7.0
+freestyle,FideFreestyleWC2026SF_25+10.pgn,FideFreestyleWC2026SF_25+10.pgn,knockout,filename/name token: 'SF',high,8.0,16.0,4.0
+freestyle,LasVegasPlayinKO_15+3.pgn,LasVegasPlayinKO_15+3.pgn,knockout,filename/name token: 'KO',high,16.0,32.0,4.0
+freestyle,LasVegasPlayinSwiss_10+2.pgn,LasVegasPlayinSwiss_10+2.pgn,swiss,filename/name token: 'Swiss',high,146.0,404.0,9.0
+freestyle,ParisFreestyleRR_10+05.pgn,ParisFreestyleRR_10+05.pgn,round-robin,filename/name token: 'RR',high,12.0,66.0,11.0
+freestyle,ParisKO_10+10.pgn,ParisKO_10+10.pgn,knockout,filename/name token: 'KO',high,5.0,6.0,4.0
+freestyle,ParisKO_90+30.pgn,ParisKO_90+30.pgn,knockout,filename/name token: 'KO',high,12.0,30.0,6.0
+freestyle,ParisPlayinKO_15+3.pgn,ParisPlayinKO_15+3.pgn,knockout,filename/name token: 'KO',high,16.0,32.0,4.0
+freestyle,ParisPlayinSwiss_10+2.pgn,ParisPlayinSwiss_10+2.pgn,swiss,filename/name token: 'Swiss',high,202.0,568.0,9.0
+freestyle,VegasGrandFinal_30+30.pgn,VegasGrandFinal_30+30.pgn,knockout,filename/name token: 'Final',high,4.0,4.0,2.0
+freestyle,VegasIntermediate1_10+10.pgn,VegasIntermediate1_10+10.pgn,knockout,filename/name token: 'Intermediate',high,2.0,2.0,2.0
+freestyle,VegasIntermediate1_30+30.pgn,VegasIntermediate1_30+30.pgn,knockout,filename/name token: 'Intermediate',high,8.0,8.0,2.0
+freestyle,VegasIntermediate2_30+30.pgn,VegasIntermediate2_30+30.pgn,knockout,filename/name token: 'Intermediate',high,4.0,4.0,2.0
+freestyle,VegasQF1_10+10.pgn,VegasQF1_10+10.pgn,knockout,filename/name token: 'QF',high,6.0,6.0,4.0
+freestyle,VegasQF1_30+30.pgn,VegasQF1_30+30.pgn,knockout,filename/name token: 'QF',high,8.0,8.0,2.0
+freestyle,VegasQF2_10+10.pgn,VegasQF2_10+10.pgn,knockout,filename/name token: 'QF',high,2.0,2.0,2.0
+freestyle,VegasQF2_30+30.pgn,VegasQF2_30+30.pgn,knockout,filename/name token: 'QF',high,8.0,8.0,2.0
+freestyle,VegasRR1_10+10.pgn,VegasRR1_10+10.pgn,round-robin,filename/name token: 'RR',high,8.0,30.0,9.0
+freestyle,VegasRR2_10+10.pgn,VegasRR2_10+10.pgn,round-robin,filename/name token: 'RR',high,8.0,28.0,7.0
+freestyle,VegasSF1_10+10.pgn,VegasSF1_10+10.pgn,knockout,filename/name token: 'SF',high,2.0,2.0,2.0
+freestyle,VegasSF1_30+30.pgn,VegasSF1_30+30.pgn,knockout,filename/name token: 'SF',high,4.0,4.0,2.0
+freestyle,VegasSF2_10+10.pgn,VegasSF2_10+10.pgn,knockout,filename/name token: 'SF',high,4.0,4.0,2.0
+freestyle,WeissenhausKO_10+10.pgn,WeissenhausKO_10+10.pgn,knockout,filename/name token: 'KO',high,4.0,6.0,4.0
+freestyle,WeissenhausPlayinKO_15+3.pgn,WeissenhausPlayinKO_15+3.pgn,knockout,filename/name token: 'KO',high,16.0,30.0,4.0
+freestyle,WeissenhausPlayinSwiss_10+2.pgn,WeissenhausPlayinSwiss_10+2.pgn,swiss,filename/name token: 'Swiss',high,248.0,651.0,9.0
+freestyle,WeissenhausRR.pgn,WeissenhausRR.pgn,round-robin,filename/name token: 'RR',high,10.0,45.0,9.0
+freestyle,lichess_Grenke-chess-festival-2025-freestyle-chess_2025.pgn,lichess_Grenke-chess-festival-2025-freestyle-chess_2025.pgn,swiss,filename/name token: 'Festival',high,243.0,623.0,9.0
+freestyle,lichess_Grenke-chess-festival-2026-freestyle-open_2026.04.06.pgn,lichess_Grenke-chess-festival-2026-freestyle-open_2026.04.06.pgn,swiss,filename/name token: 'Festival',high,235.0,621.0,9.0
+freestyle,lichess_broadcast_6-internationales-schach960-festival_meLZLdUf_2025.03.30.pgn,lichess_broadcast_6-internationales-schach960-festival_meLZLdUf_2025.03.30.pgn,swiss,filename/name token: 'Festival',high,48.0,180.0,9.0
+freestyle,weissenhausKO.pgn,weissenhausKO.pgn,knockout,filename/name token: 'KO',high,10.0,26.0,6.0
+standard,15th Nat PRC RR Men,lichess_broadcast_2025-chinese-national-games-finals-round-robin-men_5xWuH7Oe_2025.09.27.pgn,team,filename/name token: 'Nat PRC RR Men' (team RR exception),high,12.0,66.0,11.0
+standard,25th ch-EUR Indiv 2025,lichess_broadcast_european-championship-2025_ti2oVwA9_2025.03.26.pgn,swiss,filename/name token: 'ch-EUR Indiv',high,280.0,935.0,11.0
+standard,36th Cracovia Open A,lichess_broadcast_36-international-chess-festival-cracovia_QRBIWASz_2026.01.04.pgn,swiss,filename/name token: 'Open',high,148.0,631.0,9.0
+standard,Berlin U25 Open - Rapid,lichess_broadcast_berlin-u25-open-rapid_z33O6dFr_2025.11.16.pgn,swiss,filename/name token: 'Open',high,84.0,176.0,11.0
+standard,Coop Saaremaa Rapid 2025,2025-coop-saaremaa-chess-festival-rapid.pgn,swiss,filename/name token: 'Festival',high,98.0,535.0,11.0
+standard,Euro Uni Rapid Open 2025,lichess_broadcast_eusa-european-universities-chess-championship-2025-rapid_nD41hnIx_2025.09.19.pgn,swiss,filename/name token: 'Open',high,38.0,50.0,9.0
+standard,European Rapid 2025,lichess_broadcast_european-rapid-blitz-chess-championships-2025-rapid_oVwxttRi_2025.11.29.pgn,swiss,filename/name token: 'European Rapid',high,216.0,550.0,11.0
+standard,FIDE Grand Swiss 2025,lichess_broadcast_fide-grand-swiss-2025-open_vSyxclHS_2025.11.12.pgn,swiss,filename/name token: 'Grand Swiss',high,116.0,638.0,11.0
+standard,FIDE World Cup 2025 - Rapid (Tiebreak 1),FIDE_World_Cup_2025_Rapid_tiebreak1.pgn,knockout,filename/name token: 'Tiebreak',high,112.0,158.0,16.0
+standard,FIDE World Cup 2025 - Rapid (Tiebreak 2),FIDE_World_Cup_2025_Rapid_tiebreak2.pgn,knockout,filename/name token: 'Tiebreak',high,47.0,54.0,12.0
+standard,FIDE World Rapid Team - Matches 1-10,lichess_broadcast_fide-world-team-rapid-blitz-chess-championships-2026-rapid-matches-1-10_lD2y4p3R_2026.06.19.pgn,team,filename/name token: 'World Rapid Team',high,249.0,720.0,12.0
+standard,FIDE World Rapid Team - Matches 11,lichess_broadcast_fide-world-team-rapid-blitz-chess-championships-2026-rapid-matches-11_SNCblg3C_2026.06.19.pgn,team,filename/name token: 'World Rapid Team',high,308.0,1008.0,12.0
+standard,French Open Rapid 2025,lichess_broadcast_french-blitz-rapid-championship-2025-rapid_Eh27knUQ_2025.06.14.pgn,swiss,filename/name token: 'Open',high,60.0,72.0,9.0
+standard,Jerusalem Open Rapid 2025,lichess_broadcast_jerusalem-open-2025_eFfQrwGq_2025.11.27.pgn,swiss,filename/name token: 'Open',high,122.0,180.0,9.0
+standard,Szansa Open Rapid 2025,lichess_broadcast_szansa-chess-open-2025_xypdFzzj_2025.09.20.pgn,swiss,filename/name token: 'Open',high,80.0,185.0,11.0
+standard,TCh-AUT Rapid 2025,lichess_broadcast_austrian-rapid-blitz-championships-2025-rapid_15luBzFo_2025.06.20.pgn,team,filename/name token: 'TCh-',high,58.0,216.0,9.0
+standard,TechM GCL 2025,lichess_broadcast_global-chess-league-2025-round-robin_2025.12.22.pgn,team,filename/name token: 'GCL',high,36.0,180.0,30.0
+standard,TechM GCL 3rd-4th 2025,lichess_broadcast_global-chess-league-2025-final_2025.12.23.pgn,knockout,filename/name token: '3rd-4th',high,24.0,24.0,4.0
+standard,World Rapid 2025 - Open 1-30,lichess_broadcast_fide-world-rapid-blitz-championships-2025-rapid-open-1-30_eh5vhBX4_2025.12.28.pgn,swiss,filename/name token: 'World Rapid',high,151.0,390.0,13.0
+standard,World Rapid 2025 - Open 31,lichess_broadcast_fide-world-rapid-blitz-championships-2025-rapid-open-31_GPRDg7Hm_2025.12.28.pgn,swiss,filename/name token: 'World Rapid',high,237.0,1196.0,13.0
+standard,World Rapid Women 2025,lichess_broadcast_fide-world-rapid-blitz-championships-2025-rapid-women_GybFd02o_2025.12.28.pgn,swiss,filename/name token: 'World Rapid',high,141.0,770.0,11.0

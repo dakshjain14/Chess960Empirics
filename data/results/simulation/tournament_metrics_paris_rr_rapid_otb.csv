@@ -1,0 +1,10 @@
+field,metric,label,chess960_value,standard_value,difference,diff_ci_lower,diff_ci_upper,chess960_sd,standard_sd,time_control,robustness
+paris_rr,first_place_tied,a. Share of events with tied first place,0.2349,0.2409,-0.006000000000000005,-0.018099999999999977,0.004799999999999999,,,rapid,otb_only
+paris_rr,top_rated_wins_outright,b1. P(top-rated player wins outright),0.2576,0.2004,0.0572,0.04560000000000003,0.0686,,,rapid,otb_only
+paris_rr,top_rated_first_or_tied,b2. P(top-rated player finishes first or tied-first),0.3738,0.3031,0.07070000000000004,0.057794999999999964,0.0836025,,,rapid,otb_only
+paris_rr,bottom_rated_top3,c. P(lowest-rated player finishes top 3),0.0617,0.0811,-0.019400000000000008,-0.026399999999999993,-0.011897500000000007,,,rapid,otb_only
+paris_rr,n_within_1_at_penultimate,"d1. Mean # players within 1.0 of leader, penultimate round",3.2568,3.3548,-0.09799999999999986,-0.15090500000000004,-0.0497975000000003,,,rapid,otb_only
+paris_rr,n_within_05_at_penultimate,"d2. Mean # players within 0.5 of leader, penultimate round",2.1456,2.2235,-0.07790000000000008,-0.11542000000000016,-0.043000000000000135,,,rapid,otb_only
+paris_rr,winner_score,e1. Mean winner's score,7.9647,7.87665,0.08804999999999996,0.06934875000000003,0.1075512499999998,0.6979282986095348,0.6800071893002309,rapid,otb_only
+paris_rr,spread,e2. Mean score spread (winner - last),4.8976,4.75155,0.1460499999999998,0.11739874999999995,0.17530999999999997,,,rapid,otb_only
+paris_rr,draws_per_event,f. Mean draws per event,24.4019,24.3086,0.09330000000000283,-0.014507499999998253,0.2010000000000005,,,rapid,otb_only

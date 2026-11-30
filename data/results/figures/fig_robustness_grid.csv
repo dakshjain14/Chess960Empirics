@@ -1,0 +1,93 @@
+panel,check,format,estimate,text,significant
+opening,Primary estimate,classical,otr,"+23.2 [+21.9, +24.6]",True
+opening,Primary estimate,rapid,otr,"+14.8 [+13.6, +15.9]",True
+opening,Primary estimate,classical,theta,+1.44 (p < 0.001),True
+opening,Primary estimate,rapid,theta,+2.04 (p < 0.001),True
+opening,Leave one tournament out (range),classical,otr,,
+opening,Leave one tournament out (range),rapid,otr,,
+opening,Leave one tournament out (range),classical,theta,+1.41 to +1.53,True
+opening,Leave one tournament out (range),rapid,theta,+1.87 to +2.18,True
+opening,Within players seen in both formats (players higher),classical,otr,+24.7 (76 of 76),True
+opening,Within players seen in both formats (players higher),rapid,otr,+17.2 (123 of 130),True
+opening,Within players seen in both formats (players higher),classical,theta,,
+opening,Within players seen in both formats (players higher),rapid,theta,,
+opening,Standard corpus reweighted to Chess960 ratings,classical,otr,,
+opening,Standard corpus reweighted to Chess960 ratings,rapid,otr,,
+opening,Standard corpus reweighted to Chess960 ratings,classical,theta,+1.40 (p < 0.001),True
+opening,Standard corpus reweighted to Chess960 ratings,rapid,theta,+2.07 (p < 0.001),True
+opening,Game length and rating controlled,classical,otr,"+21.5 [+20.4, +22.7]",True
+opening,Game length and rating controlled,rapid,otr,"+13.1 [+12.0, +14.2]",True
+opening,Game length and rating controlled,classical,theta,,
+opening,Game length and rating controlled,rapid,theta,,
+opening,"Outcome on a proportional scale, log(ACPL + 1)",classical,otr,,
+opening,"Outcome on a proportional scale, log(ACPL + 1)",rapid,otr,,
+opening,"Outcome on a proportional scale, log(ACPL + 1)",classical,theta,p = 0.14,False
+opening,"Outcome on a proportional scale, log(ACPL + 1)",rapid,theta,p = 0.34,False
+opening,Outcome as win-probability loss,classical,otr,,
+opening,Outcome as win-probability loss,rapid,otr,,
+opening,Outcome as win-probability loss,classical,theta,p < 0.001,True
+opening,Outcome as win-probability loss,rapid,theta,p < 0.001,True
+opening,Over-the-board Chess960 only,classical,otr,,
+opening,Over-the-board Chess960 only,rapid,otr,"+22.1 [+20.2, +24.4]",True
+opening,Over-the-board Chess960 only,classical,theta,,
+opening,Over-the-board Chess960 only,rapid,theta,+2.17 (p = 0.020),True
+outcomes,Primary estimate,classical,draw,"-13.1 [-21.9, -4.3]",True
+outcomes,Primary estimate,rapid,draw,"-17.7 [-22.0, -13.3]",True
+outcomes,Primary estimate,classical,underdog_win,"+1.6 [-4.0, +7.2]",False
+outcomes,Primary estimate,rapid,underdog_win,"+6.7 [+3.3, +10.1]",True
+outcomes,Leave one tournament out (range),classical,draw,-15.8 to -10.7,True
+outcomes,Leave one tournament out (range),rapid,draw,-18.6 to -16.4,True
+outcomes,Leave one tournament out (range),classical,underdog_win,+0.8 to +3.7,False
+outcomes,Leave one tournament out (range),rapid,underdog_win,+5.2 to +8.0,True
+outcomes,Clustering on player identity,classical,draw,"-13.1 [-21.2, -4.9]",True
+outcomes,Clustering on player identity,rapid,draw,"-17.7 [-22.8, -12.5]",True
+outcomes,Clustering on player identity,classical,underdog_win,"+1.6 [-3.1, +6.4]",False
+outcomes,Clustering on player identity,rapid,underdog_win,"+6.7 [+2.9, +10.6]",True
+outcomes,Tournament-level wild bootstrap,classical,draw,-13.4 (p = 0.069),False
+outcomes,Tournament-level wild bootstrap,rapid,draw,-17.0 (p < 0.001),True
+outcomes,Tournament-level wild bootstrap,classical,underdog_win,+1.7 (p = 0.46),False
+outcomes,Tournament-level wild bootstrap,rapid,underdog_win,+6.9 (p = 0.002),True
+outcomes,"Mixed model, player and tournament intercepts",classical,draw,"-12.2 [-21.3, -3.1]",True
+outcomes,"Mixed model, player and tournament intercepts",rapid,draw,"-13.0 [-20.1, -5.9]",True
+outcomes,"Mixed model, player and tournament intercepts",classical,underdog_win,"+1.7 [-6.0, +9.5]",False
+outcomes,"Mixed model, player and tournament intercepts",rapid,underdog_win,"+6.5 [+2.0, +11.0]",True
+outcomes,Player fixed effects,classical,draw,"-13.8 [-24.5, -3.0]",True
+outcomes,Player fixed effects,rapid,draw,"-10.4 [-18.6, -2.1]",True
+outcomes,Player fixed effects,classical,underdog_win,"+4.6 [-0.9, +10.1]",False
+outcomes,Player fixed effects,rapid,underdog_win,"+7.8 [+1.1, +14.5]",True
+outcomes,Rating gap added to the draw model,classical,draw,"-12.9 [-21.6, -4.2]",True
+outcomes,Rating gap added to the draw model,rapid,draw,"-17.9 [-22.3, -13.5]",True
+outcomes,Rating gap added to the draw model,classical,underdog_win,,
+outcomes,Rating gap added to the draw model,rapid,underdog_win,,
+outcomes,Tournament-structure covariate,classical,draw,"-11.6 [-21.2, -2.0]",True
+outcomes,Tournament-structure covariate,rapid,draw,"-17.3 [-21.9, -12.7]",True
+outcomes,Tournament-structure covariate,classical,underdog_win,,
+outcomes,Tournament-structure covariate,rapid,underdog_win,,
+outcomes,Round-robins only,classical,draw,,
+outcomes,Round-robins only,rapid,draw,"-19.7 [-30.1, -9.2]",True
+outcomes,Round-robins only,classical,underdog_win,,
+outcomes,Round-robins only,rapid,underdog_win,,
+outcomes,Swiss tournaments only,classical,draw,"-4.6 [-15.7, +6.5]",False
+outcomes,Swiss tournaments only,rapid,draw,"-18.5 [-23.9, -13.1]",True
+outcomes,Swiss tournaments only,classical,underdog_win,,
+outcomes,Swiss tournaments only,rapid,underdog_win,,
+outcomes,Knockouts only,classical,draw,"-34.6 [-50.8, -18.4]",True
+outcomes,Knockouts only,rapid,draw,"-7.2 [-18.1, +3.8]",False
+outcomes,Knockouts only,classical,underdog_win,,
+outcomes,Knockouts only,rapid,underdog_win,,
+outcomes,Players rated 2500 and above,classical,draw,"-15.9 [-24.8, -6.9]",True
+outcomes,Players rated 2500 and above,rapid,draw,"-15.5 [-21.0, -10.0]",True
+outcomes,Players rated 2500 and above,classical,underdog_win,"+3.3 [-2.3, +8.9]",False
+outcomes,Players rated 2500 and above,rapid,underdog_win,"+8.1 [+3.8, +12.4]",True
+outcomes,Over-the-board Chess960 only,classical,draw,,
+outcomes,Over-the-board Chess960 only,rapid,draw,"-10.5 [-17.5, -3.5]",True
+outcomes,Over-the-board Chess960 only,classical,underdog_win,,
+outcomes,Over-the-board Chess960 only,rapid,underdog_win,"+6.3 [+0.2, +12.5]",True
+outcomes,Close-game threshold of 50 Elo,classical,draw,"-18.6 [-29.4, -7.7]",True
+outcomes,Close-game threshold of 50 Elo,rapid,draw,"-21.9 [-27.4, -16.3]",True
+outcomes,Close-game threshold of 50 Elo,classical,underdog_win,"+2.7 [-5.3, +10.7]",False
+outcomes,Close-game threshold of 50 Elo,rapid,underdog_win,"+5.8 [+0.9, +10.7]",True
+outcomes,Close-game threshold of 200 Elo,classical,draw,"-15.9 [-20.7, -11.2]",True
+outcomes,Close-game threshold of 200 Elo,rapid,draw,"-14.9 [-18.2, -11.7]",True
+outcomes,Close-game threshold of 200 Elo,classical,underdog_win,"+1.9 [-1.4, +5.2]",False
+outcomes,Close-game threshold of 200 Elo,rapid,underdog_win,"+7.2 [+4.7, +9.8]",True

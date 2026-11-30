@@ -1,5 +1,5 @@
-"""fig2_outcomes.py — abstract Figure 2: game outcomes (underdog win / draw
-/ favorite win) by rating-gap bin, Chess960 vs. standard chess.
+"""fig2_outcomes.py — game outcomes (underdog win / draw / favorite win) by
+rating-gap bin, Chess960 vs. standard chess.
 
 Reads ``c5_outcomes.csv`` directly and calls
 ``pipeline.figures.figures.outcome_stacked_bars`` — no new computation.

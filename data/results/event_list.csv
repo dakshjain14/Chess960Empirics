@@ -1,0 +1,111 @@
+corpus,event,format,source_type,time_control,games_in_source_file,games_analyzed,source_platform,structure
+freestyle,Biel960Swiss.pgn,classical,over-the-board,3600+30,62,13,Lichess broadcast,swiss
+freestyle,ParisKO_90+30.pgn,classical,over-the-board,5400+30,30,30,Lichess broadcast,knockout
+freestyle,lichess_Grenke-chess-festival-2025-freestyle-chess_2025.pgn,classical,over-the-board,5400+30,623,610,Lichess broadcast,swiss
+freestyle,lichess_Grenke-chess-festival-2026-freestyle-open_2026.04.06.pgn,classical,over-the-board,5400+30,621,606,Lichess broadcast,swiss
+freestyle,weissenhausKO.pgn,classical,over-the-board,5400+30,26,26,Lichess broadcast,knockout
+freestyle,2025-freestyle-chess-grand-slam-las-vegas-play-in-5th-8th-ko.pgn,rapid,online play-in,900+3,8,8,Chess.com,knockout
+freestyle,2025-freestyle-chess-grand-slam-paris-play-in-5th-8th-ko.pgn,rapid,online play-in,900+3,8,8,Chess.com,knockout
+freestyle,2026-fide-freestyle-chess-world-championship-play-in-ko.pgn,rapid,online play-in,900+3,9,9,Chess.com,knockout
+freestyle,2026-fide-freestyle-chess-world-championship-play-in-swiss.pgn,rapid,online play-in,600+2,332,288,Chess.com,swiss
+freestyle,AccentusChess960Challengers-Biel.pgn,rapid,over-the-board,900+5,21,21,Lichess broadcast,round-robin
+freestyle,AccentusChess960Masters-Biel.pgn,rapid,over-the-board,900+5,21,21,Lichess broadcast,round-robin
+freestyle,CapeTownKO_10+5.pgn,rapid,over-the-board,600+5,2,2,Lichess broadcast,knockout
+freestyle,CapeTownKO_30+15.pgn,rapid,over-the-board,1800+15,22,22,Lichess broadcast,knockout
+freestyle,CapeTownRR_10+5.pgn,rapid,over-the-board,600+5,28,28,Lichess broadcast,round-robin
+freestyle,ClutchChessLegends-Rapid.pgn,rapid,over-the-board,1500+10,6,6,Lichess broadcast,other
+freestyle,FideFreestyleWC2026F_25+10.pgn,rapid,over-the-board,1500+10,13,13,Lichess broadcast,knockout
+freestyle,FideFreestyleWC2026RR_10+5.pgn,rapid,over-the-board,600+5,28,28,Lichess broadcast,round-robin
+freestyle,FideFreestyleWC2026SF_25+10.pgn,rapid,over-the-board,1500+10,16,16,Lichess broadcast,knockout
+freestyle,LasVegasPlayinKO_15+3.pgn,rapid,online play-in,900+3,32,32,Chess.com,knockout
+freestyle,LasVegasPlayinSwiss_10+2.pgn,rapid,online play-in,600+2,404,300,Chess.com,swiss
+freestyle,ParisFreestyleRR_10+05.pgn,rapid,over-the-board,600+10,66,66,Lichess broadcast,round-robin
+freestyle,ParisKO_10+10.pgn,rapid,over-the-board,600+10,6,6,Lichess broadcast,knockout
+freestyle,ParisPlayinKO_15+3.pgn,rapid,online play-in,900+3,32,32,Chess.com,knockout
+freestyle,ParisPlayinSwiss_10+2.pgn,rapid,online play-in,600+2,568,459,Chess.com,swiss
+freestyle,Vegas5-6-7-8thPlace_10+10.pgn,rapid,over-the-board,600+10,4,4,Lichess broadcast,knockout
+freestyle,VegasGrandFinal_30+30.pgn,rapid,over-the-board,1800+30,4,4,Lichess broadcast,knockout
+freestyle,VegasIntermediate1_10+10.pgn,rapid,over-the-board,600+10,2,2,Lichess broadcast,knockout
+freestyle,VegasIntermediate1_30+30.pgn,rapid,over-the-board,1800+30,8,8,Lichess broadcast,knockout
+freestyle,VegasIntermediate2_30+30.pgn,rapid,over-the-board,1800+30,4,4,Lichess broadcast,knockout
+freestyle,VegasQF1_10+10.pgn,rapid,over-the-board,600+10,6,6,Lichess broadcast,knockout
+freestyle,VegasQF1_30+30.pgn,rapid,over-the-board,1800+30,8,8,Lichess broadcast,knockout
+freestyle,VegasQF2_10+10.pgn,rapid,over-the-board,600+10,2,2,Lichess broadcast,knockout
+freestyle,VegasQF2_30+30.pgn,rapid,over-the-board,1800+30,8,8,Lichess broadcast,knockout
+freestyle,VegasRR1_10+10.pgn,rapid,over-the-board,600+10,30,30,Lichess broadcast,round-robin
+freestyle,VegasRR2_10+10.pgn,rapid,over-the-board,600+10,28,28,Lichess broadcast,round-robin
+freestyle,VegasSF1_10+10.pgn,rapid,over-the-board,600+10,2,2,Lichess broadcast,knockout
+freestyle,VegasSF1_30+30.pgn,rapid,over-the-board,1800+30,4,4,Lichess broadcast,knockout
+freestyle,VegasSF2_10+10.pgn,rapid,over-the-board,600+10,4,4,Lichess broadcast,knockout
+freestyle,WeissenhausKO_10+10.pgn,rapid,over-the-board,600+10,6,6,Lichess broadcast,knockout
+freestyle,WeissenhausPlayinKO_15+3.pgn,rapid,online play-in,900+3,30,30,Chess.com,knockout
+freestyle,WeissenhausPlayinSwiss_10+2.pgn,rapid,online play-in,600+2,651,513,Chess.com,swiss
+freestyle,WeissenhausRR.pgn,rapid,over-the-board,600+10,45,45,Lichess broadcast,round-robin
+freestyle,lichess_broadcast_6-internationales-schach960-festival_meLZLdUf_2025.03.30.pgn,rapid,over-the-board,1500+30,180,87,Lichess broadcast,swiss
+standard,12th Sinquefield Cup,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,13th Norway Chess 2025,classical,over-the-board,40/7200:0+10,30,30,Lichess broadcast,round-robin
+standard,15th London Classic Elite,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,22nd Karpov Int.,classical,over-the-board,40/6000+30:3000+30,45,45,Lichess broadcast,round-robin
+standard,25th ch-EUR Indiv 2025,classical,over-the-board,40/5400+30:1800+30,935,932,Lichess broadcast,swiss
+standard,2nd Al-Beruniy Masters,classical,over-the-board,5400+30,45,45,Lichess broadcast,round-robin
+standard,2nd UzChess Cup Masters,classical,over-the-board,5400+30,45,45,Lichess broadcast,round-robin
+standard,36th Cracovia Open A,classical,over-the-board,40/5400+30:1800+30,631,623,Lichess broadcast,swiss
+standard,4th UZB President Masters,classical,over-the-board,5400+30,45,45,Lichess broadcast,round-robin
+standard,61st Rubinstein ALREH,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,7th Prague Challengers,classical,over-the-board,40/5400+30:1800+30,45,44,Lichess broadcast,round-robin
+standard,7th Prague Masters 2025,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,87th Tata Steel Masters,classical,over-the-board,40/6000+30:20/3000+30:15+30,91,91,Lichess broadcast,round-robin
+standard,88th Tata Steel Masters,classical,over-the-board,40/7200:1800+30,91,91,Lichess broadcast,round-robin
+standard,96th ch-GER Masters 2025,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,Djerba Masters 2025,classical,over-the-board,5400+30,45,45,Lichess broadcast,round-robin
+standard,FIDE Grand Swiss 2025,classical,over-the-board,40/6000+30:20/3000+30:900+30,638,637,Lichess broadcast,swiss
+standard,FIDE World Cup 2025 - Classical,classical,over-the-board,40/5400+30:1800+30,412,401,Lichess broadcast,knockout
+standard,Fujairah Global Superstars,classical,over-the-board,5400+30,186,186,Lichess broadcast,swiss
+standard,KazChess Masters 2025,classical,over-the-board,5400+30,45,44,Lichess broadcast,round-robin
+standard,Quantbox Chennai GM 2025,classical,over-the-board,5400+30,45,45,Lichess broadcast,round-robin
+standard,Serbia Open 2025 Masters,classical,over-the-board,40/5400+30:1800+30,216,212,Lichess broadcast,swiss
+standard,Stepan Avagyan Mem 2025,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,Superbet ROM Classic 2025,classical,over-the-board,40/5400+30:1800+30,45,45,Lichess broadcast,round-robin
+standard,ch-USA 2025,classical,over-the-board,40/5400+30:1800+30,72,66,Lichess broadcast,round-robin
+standard,11th Gashimov Mem Rapid,rapid,over-the-board,900+10,30,30,Lichess broadcast,round-robin
+standard,15th LCC Super Rapid 2025,rapid,over-the-board,900+10,680,293,Lichess broadcast,swiss
+standard,15th Nat PRC RR Men,rapid,over-the-board,1500+10,66,45,Lichess broadcast,round-robin
+standard,2025 Clutch Chess Champions Showdown,rapid,over-the-board,600+5,36,36,Lichess broadcast,round-robin
+standard,23rd Nancy Rapid 2025,rapid,over-the-board,900+3,72,55,Lichess broadcast,swiss
+standard,24th OGD Rapid 2025,rapid,over-the-board,900+5,177,56,Lichess broadcast,swiss
+standard,36th Czech Rapid G1 2025,rapid,over-the-board,1200+10,252,216,Lichess broadcast,swiss
+standard,8th Salamanca Masters,rapid,over-the-board,1800+5,30,30,Lichess broadcast,round-robin
+standard,Asrian Mem Rapid 2025,rapid,over-the-board,900+10,45,45,Lichess broadcast,round-robin
+standard,Balaton Grand Rapid 2025,rapid,over-the-board,2700+10,36,36,Lichess broadcast,team
+standard,Berlin U25 Open - Rapid,rapid,over-the-board,600+5,176,142,Lichess broadcast,swiss
+standard,Coop Saaremaa Rapid 2025,rapid,over-the-board,720+5,535,75,Chess.com,swiss
+standard,Euro Uni Rapid Open 2025,rapid,over-the-board,1500+10,50,37,Lichess broadcast,team
+standard,European Rapid 2025,rapid,over-the-board,900+10,550,486,Lichess broadcast,swiss
+standard,European Women Rapid 2026,rapid,over-the-board,900+10,176,155,Lichess broadcast,swiss
+standard,FIDE World Cup 2025 - Rapid (Tiebreak 1),rapid,over-the-board,900+10,158,158,Lichess broadcast,knockout
+standard,FIDE World Cup 2025 - Rapid (Tiebreak 2),rapid,over-the-board,600+10,54,54,Lichess broadcast,knockout
+standard,FIDE World Rapid Team - Matches 1-10,rapid,over-the-board,900+10,720,571,Lichess broadcast,team
+standard,FIDE World Rapid Team - Matches 11,rapid,over-the-board,900+10,1008,524,Lichess broadcast,team
+standard,Freedom24 Ladies Rapid,rapid,over-the-board,900+10,30,30,Lichess broadcast,round-robin
+standard,French Open Rapid 2025,rapid,over-the-board,900+3,72,65,Lichess broadcast,swiss
+standard,Grand Prix PlusCity Rapid,rapid,over-the-board,600+5,180,158,Lichess broadcast,swiss
+standard,Jerusalem Masters 2025,rapid,over-the-board,900+5,66,66,Lichess broadcast,round-robin
+standard,Jerusalem Open Rapid 2025,rapid,over-the-board,900+5,180,145,Lichess broadcast,swiss
+standard,Rapid GP RUS TOP28,rapid,over-the-board,900+10,91,91,Lichess broadcast,round-robin
+standard,Saint Louis Rapid 2025,rapid,over-the-board,900+10,45,45,Lichess broadcast,round-robin
+standard,Shenzhen Nanshan 2025,rapid,over-the-board,900+10,53,53,Lichess broadcast,knockout
+standard,SuperUnited CRO Rapid 2025,rapid,over-the-board,1500+10,45,45,Lichess broadcast,round-robin
+standard,Superbet POL Rapid 2025,rapid,over-the-board,1500+10,45,45,Lichess broadcast,round-robin
+standard,Szansa Open Rapid 2025,rapid,over-the-board,600+2,185,148,Lichess broadcast,swiss
+standard,TCh-AUT Rapid 2025,rapid,over-the-board,900+10,216,63,Lichess broadcast,swiss
+standard,Tata Steel India Rapid,rapid,over-the-board,900+10,45,45,Lichess broadcast,round-robin
+standard,Tata Steel India Rapid w,rapid,over-the-board,900+10,45,45,Lichess broadcast,round-robin
+standard,TechM GCL 2025,rapid,over-the-board,40/1200:0+2,180,180,Lichess broadcast,team
+standard,TechM GCL 3rd-4th 2025,rapid,over-the-board,40/1200:0+2,24,24,Lichess broadcast,knockout
+standard,Ugra Cup Rapid 2025,rapid,over-the-board,900+10,132,111,Lichess broadcast,swiss
+standard,Vaganian Cup Rapid 2025,rapid,over-the-board,600+5,45,36,Lichess broadcast,round-robin
+standard,World Rapid 2025 - Open 1-30,rapid,over-the-board,900+10,390,389,Lichess broadcast,swiss
+standard,World Rapid 2025 - Open 31,rapid,over-the-board,900+10,1196,1119,Lichess broadcast,swiss
+standard,World Rapid Women 2025,rapid,over-the-board,900+10,770,597,Lichess broadcast,swiss
+standard,ch-HUN Rapid 2025,rapid,over-the-board,1200+5,216,189,Lichess broadcast,swiss
+standard,ch-IND Rapid 2025,rapid,over-the-board,900+10,88,71,Lichess broadcast,swiss

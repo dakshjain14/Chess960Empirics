@@ -11,8 +11,10 @@ Method: ATT-style IPW. Propensity model ``is_chess960 ~ own_rating``, fit
 separately per format on the full corpus (``game_features.parquet``, no
 source_type restriction). Chess960 rows keep weight 1; standard rows are
 weighted by the odds of being Chess960 given ``own_rating``. The weighted
-gradient fit (ipw_gradient) reports HC1 robust (sandwich) SEs, since IPW
-weighting induces heteroskedasticity WLS's default SE ignores.
+gradient fit (ipw_gradient) reports one-way player-clustered SEs (bare
+``player_name``), not just heteroskedasticity-robust, since IPW weighting
+induces heteroskedasticity on top of the within-player correlation the
+baseline gradient test already clusters for.
 
 Run:  .venv-pipeline/bin/python -m pipeline.analysis.matching
 """

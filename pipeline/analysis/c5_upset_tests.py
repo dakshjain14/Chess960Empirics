@@ -17,10 +17,9 @@ tournament present in either corpus excluded in turn and the AME
 refit, tracking whether the CI excludes zero under every exclusion.
 
 The descriptive per-(format, gap_bin) outcome-shares table across the
-full 0-100/101-250/251+ range (the numbers behind Figure 2, no
-significance test on the 101-250/251+ bins, since the claim itself is
-scoped to |gap| <= 100 only) lives in `c5_bin_table.py` ->
-`c5_outcomes.csv`, not here.
+full 0-100/101-250/251+ range (no significance test on the
+101-250/251+ bins, since the claim itself is scoped to |gap| <= 100
+only) lives in `c5_bin_table.py` -> `c5_outcomes.csv`, not here.
 
 Run:  PYTHONPATH=. .venv-pipeline/bin/python pipeline/analysis/c5_upset_tests.py
       PYTHONPATH=. .venv-pipeline/bin/python pipeline/analysis/c5_upset_tests.py --source-type otb

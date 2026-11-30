@@ -61,7 +61,20 @@ PER_MOVE_COLUMNS: tuple[str, ...] = (
     "time_spent",
     "own_rating",
     "opponent_rating",
+    "eval_before_cp",
+    "eval_after_cp",
 )
+
+#: Separate from CPL_CAP/MATE_SCORE_CP (which cap the *difference* used to
+#: derive cpl) -- this caps the raw White-POV eval itself, so a mate score
+#: doesn't register as an arbitrarily large evaluation.
+EVAL_STORE_CAP_CP = 1000.0
+
+
+def _cap_eval(cp: float | None) -> float | None:
+    if cp is None:
+        return None
+    return max(-EVAL_STORE_CAP_CP, min(EVAL_STORE_CAP_CP, cp))
 
 OUT_PATH = PROCESSED_DIR / "per_move_data.parquet"
 EXCLUSIONS_LOG = RESULTS_DIR / "h1_pipeline_exclusions.parquet"
@@ -181,6 +194,8 @@ def extract_game_rows(game: chess.pgn.Game) -> list[dict]:
             before_mover = prev_white_cp if mover == chess.WHITE else -prev_white_cp
             after_mover = after_white_cp if mover == chess.WHITE else -after_white_cp
             cpl = min(max(before_mover - after_mover, 0.0), float(CPL_CAP))
+        eval_before_cp = _cap_eval(prev_white_cp)
+        eval_after_cp = _cap_eval(after_white_cp)
         prev_white_cp = after_white_cp
 
         tspent_m = _TSPENT_VALUE_RE.search(comment)
@@ -201,6 +216,8 @@ def extract_game_rows(game: chess.pgn.Game) -> list[dict]:
                 "time_spent": time_spent,
                 "own_rating": white_elo if mover == chess.WHITE else black_elo,
                 "opponent_rating": black_elo if mover == chess.WHITE else white_elo,
+                "eval_before_cp": eval_before_cp,
+                "eval_after_cp": eval_after_cp,
             }
         )
     return rows
@@ -242,6 +259,8 @@ def main() -> pd.DataFrame:
     df["move_number"] = df["move_number"].astype("Int64")
     df["cpl"] = pd.to_numeric(df["cpl"], errors="coerce")
     df["time_spent"] = pd.to_numeric(df["time_spent"], errors="coerce")
+    df["eval_before_cp"] = pd.to_numeric(df["eval_before_cp"], errors="coerce")
+    df["eval_after_cp"] = pd.to_numeric(df["eval_after_cp"], errors="coerce")
     df["own_rating"] = pd.to_numeric(df["own_rating"], errors="coerce").astype("Int64")
     df["opponent_rating"] = pd.to_numeric(df["opponent_rating"], errors="coerce").astype("Int64")
 

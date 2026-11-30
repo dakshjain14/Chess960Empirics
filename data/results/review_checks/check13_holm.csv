@@ -1,0 +1,9 @@
+claim,format,p_value,p_value_holm,significant_raw,significant_holm
+"Claim 1 (opening prep, within-player OTR)",classical,3.6060528034893936e-14,1.4424211213957575e-13,True,True
+Claim 2 (rating/accuracy gradient),classical,9.883842461212729e-23,6.91868972284891e-22,True,True
+Claim 3 (close-game draw rate),classical,0.0035704520545278475,0.007140904109055695,True,True
+Claim 4 (underdog win rate),classical,0.5682567341497476,0.5682567341497476,False,False
+"Claim 1 (opening prep, within-player OTR)",rapid,1.1682813873815802e-21,7.009688324289481e-21,True,True
+Claim 2 (rating/accuracy gradient),rapid,1.979906735785296e-23,1.583925388628237e-22,True,True
+Claim 3 (close-game draw rate),rapid,2.2707037092945636e-15,1.1353518546472818e-14,True,True
+Claim 4 (underdog win rate),rapid,0.00010073012926820816,0.0003021903878046245,True,True

@@ -1,0 +1,5 @@
+format,corpus,n_games,median_game_length_moves,mean_game_length_moves
+classical,Chess960,1285,38.0,40.2
+classical,Standard,3942,42.5,45.89523084728564
+rapid,Chess960,2160,41.0,43.8287037037037
+rapid,Standard,6804,45.0,47.655496766607875

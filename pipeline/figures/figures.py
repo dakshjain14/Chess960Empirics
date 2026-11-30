@@ -1,6 +1,6 @@
-"""Plotting functions for the two paper figures: rating_accuracy_gradient_plot
-(Figure 1: C1-adjacent gradient scatter + fit lines) and outcome_stacked_bars
-(Figure 2: C4 game outcomes, 100% stacked bars). All matplotlib, 300 DPI,
+"""Plotting functions for two paper figures: rating_accuracy_gradient_plot
+(C1-adjacent gradient scatter + fit lines) and outcome_stacked_bars
+(C4 game outcomes, 100% stacked bars). All matplotlib, 300 DPI,
 Okabe-Ito colourblind-safe hex, write a PNG and return the Figure (no
 plt.show).
 """
@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from pipeline.config import CORPUS_COLORS, FIG_DPI, OKABE_ITO
+from pipeline.config import CORPUS_COLORS, FIG_DPI, OKABE_ITO, OUTCOME_COLORS
 
 _FALLBACK_SERIES = (OKABE_ITO["vermillion"], OKABE_ITO["blue"], OKABE_ITO["bluish_green"],
                     OKABE_ITO["orange"], OKABE_ITO["reddish_purple"], OKABE_ITO["sky_blue"])
@@ -32,8 +32,8 @@ _CORPUS_LABELS = {"freestyle": "Chess960", "standard": "Standard"}
 
 
 def _corpus_label(corpus: str) -> str:
-    """Paper-facing corpus name — "freestyle" is internal, Figure 2 and the
-    paper text both say "Chess960"."""
+    """Paper-facing corpus name — "freestyle" is internal; the figures and
+    text both say "Chess960"."""
     return _CORPUS_LABELS.get(str(corpus).lower(), str(corpus))
 
 
@@ -116,9 +116,6 @@ def rating_accuracy_gradient_plot(
         ax.set_axisbelow(True)
 
     axes[0].set_ylabel("opening ACPL  (centipawns, moves 1-15)", fontsize=10)
-    fig.suptitle("Opening accuracy by rating: the absolute gap between stronger and weaker "
-                 "players is larger in Chess960",
-                 fontsize=13, y=1.02)
     fig.text(0.5, -0.02, f"y-axis capped at {y_cap:.0f}cp (99.5th percentile) for readability — "
              "all points, including outliers above the cap, are included in the fitted lines",
              ha="center", fontsize=8, style="italic", color="#555555")
@@ -130,11 +127,7 @@ def rating_accuracy_gradient_plot(
 # outcome_stacked_bars                                                         #
 # --------------------------------------------------------------------------- #
 
-_OUTCOME_COLORS: dict[str, str] = {
-    "underdog_win": OKABE_ITO["orange"],
-    "draw": "#BBBBBB",
-    "favourite_win": OKABE_ITO["blue"],
-}
+_OUTCOME_COLORS: dict[str, str] = dict(OUTCOME_COLORS)
 
 
 def outcome_stacked_bars(
@@ -178,7 +171,8 @@ def outcome_stacked_bars(
         for gb in bin_labels:
             row = df[df[gap_bin_col] == gb].iloc[0]
             bar_centers = []
-            for corpus_label, prefix in (("Chess960", "chess960"), ("Standard", "standard")):
+            # Standard first, then Chess960: the same order as every other outcome figure.
+            for bar_i, (corpus_label, prefix) in enumerate((("Standard", "standard"), ("Chess960", "chess960"))):
                 bottom = 0.0
                 for seg_key, seg_label in segments:
                     val = float(row[f"{prefix}_{seg_key}_pct"])
@@ -187,6 +181,10 @@ def outcome_stacked_bars(
                     if val >= 5.0:
                         ax.text(x, bottom + val / 2, f"{val:.0f}%", ha="center", va="center",
                                  fontsize=8, color="white" if seg_key != "draw" else "#222222")
+                    elif val >= 0.5:  # too thin for an inside label: write it beside the bar
+                        side = -1 if bar_i == 0 else 1
+                        ax.text(x + side * (bar_width / 2 + 0.06), bottom + val / 2, f"{val:.0f}%",
+                                ha="right" if side < 0 else "left", va="center", fontsize=7, color="#333333")
                     legend_handles.setdefault(seg_label, bar[0])
                     bottom += val
                 xticks.append(x)
@@ -211,8 +209,81 @@ def outcome_stacked_bars(
     handles = list(legend_handles.values())
     labels = list(legend_handles.keys())
     fig.legend(handles, labels, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.04))
-    fig.suptitle("Game outcomes by rating gap: underdog win, draw and favorite win, "
-                 "Chess960 vs. standard chess", fontsize=13, y=1.1)
+    fig.tight_layout()
+    _save(fig, output_path, dpi)
+    return fig
+
+
+# --------------------------------------------------------------------------- #
+# effects_forest_plot                                                          #
+# --------------------------------------------------------------------------- #
+
+_EFFECT_ROWS: tuple[tuple[str, str], ...] = (
+    ("draw", "draw"),
+    ("underdog_win", "underdog win"),
+    ("favourite_win", "favorite win"),
+)
+_EFFECT_COLORS: dict[str, str] = dict(OUTCOME_COLORS)
+
+
+def effects_forest_plot(
+    effects: pd.DataFrame,
+    output_path: str | Path,
+    *,
+    formats: tuple[str, ...] = ("classical", "rapid"),
+    dpi: int = FIG_DPI,
+) -> plt.Figure:
+    """Average marginal effects (Chess960 - standard, percentage points) on
+    draw / underdog-win / favorite-win among players at most 100 Elo apart,
+    one panel per format. Each row: a point for the AME, a thin line for its
+    95% CI, and -- for draw and underdog win, where a leave-one-tournament-
+    out sweep exists -- a wider shaded bar for the LOTO min-max range behind
+    the CI. A vertical line marks zero effect. effects is one row per
+    (format, outcome) with columns ame_pp, ci_lower_pp, ci_upper_pp, and
+    optionally loto_min_pp/loto_max_pp (absent/NaN where no LOTO sweep
+    exists for that outcome)."""
+    fig, axes = plt.subplots(1, len(formats), figsize=(6.5 * len(formats), 3.6), sharex=True)
+    if len(formats) == 1:
+        axes = [axes]
+
+    row_labels = [label for _, label in _EFFECT_ROWS]
+    y_pos = {key: len(_EFFECT_ROWS) - 1 - i for i, (key, _) in enumerate(_EFFECT_ROWS)}
+
+    for ax, fmt in zip(axes, formats):
+        df = effects[effects["format"] == fmt]
+        for key, _ in _EFFECT_ROWS:
+            row = df[df["outcome"] == key]
+            if row.empty:
+                continue
+            row = row.iloc[0]
+            y = y_pos[key]
+            color = _EFFECT_COLORS[key]
+
+            loto_min = row.get("loto_min_pp")
+            loto_max = row.get("loto_max_pp")
+            if pd.notna(loto_min) and pd.notna(loto_max):
+                ax.plot([loto_min, loto_max], [y, y], color=color, alpha=0.30,
+                        linewidth=10, solid_capstyle="butt", zorder=1)
+
+            ax.plot([row["ci_lower_pp"], row["ci_upper_pp"]], [y, y], color=color,
+                     linewidth=2, zorder=2)
+            ax.plot(row["ci_lower_pp"], y, marker="|", color=color, markersize=10, zorder=2)
+            ax.plot(row["ci_upper_pp"], y, marker="|", color=color, markersize=10, zorder=2)
+            ax.plot(row["ame_pp"], y, marker="o", color=color, markersize=8,
+                     markeredgecolor="white", markeredgewidth=0.8, zorder=3)
+
+        ax.axvline(0, color="#444444", linewidth=1, linestyle="--", zorder=0)
+        ax.set_yticks(list(y_pos.values()))
+        ax.set_yticklabels([lbl for key, lbl in _EFFECT_ROWS], fontsize=10)
+        ax.set_ylim(-0.7, len(_EFFECT_ROWS) - 0.3)
+        ax.set_title(fmt.capitalize(), fontsize=13, fontweight="bold")
+        ax.set_xlabel("average marginal effect\n(percentage points, Chess960 − standard)",
+                       fontsize=9)
+        ax.grid(axis="x", alpha=0.25, linewidth=0.6)
+        ax.set_axisbelow(True)
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
     fig.tight_layout()
     _save(fig, output_path, dpi)
     return fig

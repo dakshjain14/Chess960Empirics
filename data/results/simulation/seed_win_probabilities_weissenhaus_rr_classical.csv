@@ -1,0 +1,21 @@
+corpus,seed,player_name,rating,p_win_outright,p_first_or_tied
+freestyle,1,"Carlsen, Magnus",2833.0,0.186,0.3029
+freestyle,2,"Caruana, Fabiano",2803.0,0.1187,0.2085
+freestyle,3,"Nakamura, Hikaru",2802.0,0.1112,0.1959
+freestyle,4,Gukesh D,2777.0,0.0827,0.1502
+freestyle,5,"Abdusattorov, Nodirbek",2766.0,0.0629,0.1202
+freestyle,6,"Firouzja, Alireza",2760.0,0.0533,0.1078
+freestyle,7,"Aronian, Levon",2745.0,0.0424,0.0858
+freestyle,8,"Keymer, Vincent",2731.0,0.0322,0.0693
+freestyle,9,"Fedoseev, Vladimir",2724.0,0.029,0.0631
+freestyle,10,"Sindarov, Javokhir",2700.0,0.0201,0.0472
+standard,1,"Carlsen, Magnus",2833.0,0.1971,0.3387
+standard,2,"Caruana, Fabiano",2803.0,0.1124,0.2229
+standard,3,"Nakamura, Hikaru",2802.0,0.1017,0.2042
+standard,4,Gukesh D,2777.0,0.0782,0.167
+standard,5,"Abdusattorov, Nodirbek",2766.0,0.0511,0.1186
+standard,6,"Firouzja, Alireza",2760.0,0.0489,0.1112
+standard,7,"Aronian, Levon",2745.0,0.0297,0.0786
+standard,8,"Keymer, Vincent",2731.0,0.0345,0.0822
+standard,9,"Fedoseev, Vladimir",2724.0,0.0232,0.0602
+standard,10,"Sindarov, Javokhir",2700.0,0.0173,0.0495

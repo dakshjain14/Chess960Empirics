@@ -1,0 +1,23 @@
+player_name,rating,rating_source,event,time_control,robustness
+"Carlsen, Magnus",2819.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Caruana, Fabiano",2756.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Firouzja, Alireza",2754.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Aronian, Levon",2745.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Fedoseev, Vladimir",2739.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Nakamura, Hikaru",2734.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Abdusattorov, Nodirbek",2732.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Sindarov, Javokhir",2668.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+Gukesh D,2654.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Keymer, Vincent",2649.0,rapid_list,WeissenhausRR.pgn,rapid,primary
+"Carlsen, Magnus",2819.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Nepomniachtchi, Ian",2758.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Caruana, Fabiano",2756.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Vachier-Lagrave, Maxime",2745.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Nakamura, Hikaru",2734.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Abdusattorov, Nodirbek",2732.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Rapport, Richard",2709.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+Erigaisi Arjun,2708.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+Praggnanandhaa R,2684.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+Gukesh D,2654.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Vidit, Santosh Gujrathi",2650.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary
+"Keymer, Vincent",2649.0,rapid_list,ParisFreestyleRR_10+05.pgn,rapid,primary

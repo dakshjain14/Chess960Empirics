@@ -39,12 +39,12 @@ Both manifests are loaded and combined at startup (`manifest_loader.load_manifes
 **Full rebuild from raw PGNs** (only if you don't have `Updated_engine_eval/`, which is not in the public repository; needs FIDE rating lists and Stockfish):
 
 1. `python -m pipeline.run_pipeline --stage refresh_corrected_data`: `data/games/` → `Updated_Ratings/` → `Updated_Time/`.
-2. `engine_annotate_standalone.py`: `Updated_Time/` → `Updated_engine_eval/` (about 20 hours on 8 cores).
+2. `engine_annotate_standalone.py`: `Updated_Time/` → `Updated_engine_eval/`.
 3. `./run_all.sh`.
 
 **Everything, from `Updated_engine_eval/`:** `./run_all.sh`. It defines and runs every step in order and stops at the first failure; its comments say what each step produces and which steps need files not in the repository.
 
-**Reproducing from tracked files only.** `./run_all.sh --from-tracked` skips every step that needs `Updated_Time/` or `Updated_engine_eval/` (printing one line per skipped step) and runs everything else against the tracked Parquet/CSV files already in the repo — no FIDE rating lists, no Stockfish, no local rebuild. It reproduces H1a, H1b, C2 (the rating/accuracy gradient), the band-level difference/interaction tests, C3, C4/C5, every LOTO/matching/IPW/ply-by-ply/coverage-sensitivity check and figure, the CPL≥100 opening-error ratio (`volatility.py --from-tracked`, reads `per_move_data.parquet` -> `cpl100_opening_tracked.csv`), and `player_overlap.py`'s within-player paired comparison (it falls back to FideId tags in the tracked raw PGNs under `data/games/` when `Updated_engine_eval/` is absent — see its docstring for the one caveat, a handful of Standard games whose FideId is only patched by `standard_rating_backfill.py`'s manual-candidates step). It does not reproduce `volatility.py`'s in-game swings or outcome-volatility ratio, which re-parse the raw engine-annotated PGNs directly and need `Updated_engine_eval/` on disk. See root `README.md`'s "Reproducing the results" section.
+**Reproducing from tracked files only.** `./run_all.sh --from-tracked` skips every step that needs `Updated_Time/` or `Updated_engine_eval/` (printing one line per skipped step) and runs everything else against the tracked Parquet/CSV files already in the repo — no FIDE rating lists, no Stockfish, no local rebuild. It reproduces H1a, H1b, C2 (the rating/accuracy gradient), the band-level difference/interaction tests, C3, C4/C5, every LOTO/matching/IPW/ply-by-ply/coverage-sensitivity check and figure, the CPL≥100 opening-error ratio and the outcome-volatility ratio (`volatility.py`, reads `per_move_data.parquet` and the tracked scalars Parquet files -> `cpl100_opening_tracked.csv`, `outcome_volatility.csv` — this script reads only tracked files either way, so it runs the same way in both modes), and `player_overlap.py`'s within-player paired comparison (it falls back to FideId tags in the tracked raw PGNs under `data/games/` when `Updated_engine_eval/` is absent — see its docstring for the one caveat, a handful of Standard games whose FideId is only patched by `standard_rating_backfill.py`'s manual-candidates step). The one step it does not reproduce is `h1_stage1_extract_per_move.py`'s own extraction of `per_move_data.parquet` from the raw engine-annotated PGNs, which needs `Updated_engine_eval/` on disk (the tracked copy of `per_move_data.parquet` is used as-is instead). See root `README.md`'s "Reproducing the results" section.
 
 
 **Adding or replacing one PGN.** Each stage re-derives only missing or stale files, so this is fast:
@@ -82,7 +82,7 @@ Both manifests are loaded and combined at startup (`manifest_loader.load_manifes
 | `analysis/h1_stage1`–`h1_stage4_*.py` | Per-move data → per-game features → bands → H1a, H1b, C2 and gradient tests |
 | `analysis/h1_band_tests.py` | Per-band Chess960 − standard differences (player-block bootstrap), Cochran's Q, pooled H1b |
 | `analysis/player_overlap.py` | Within-player comparison across corpora |
-| `analysis/volatility.py` | In-game swings and lead changes (moves 1–15); outcome volatility (C3) |
+| `analysis/volatility.py` | CPL≥100 opening-error ratio; outcome volatility (C3) |
 | `analysis/ply_by_ply.py` | Ply-by-ply accuracy-gap curve |
 | `analysis/coverage_sensitivity.py` | H1b clock-coverage disclosure and complete-case check |
 | `analysis/matching.py` | Covariate balance and IPW check on the gradient |
@@ -90,12 +90,12 @@ Both manifests are loaded and combined at startup (`manifest_loader.load_manifes
 | **Analysis: Claims 3–4** | |
 | `analysis/c3_close_game_drawrate.py` | C3: draw rate for \|gap\| ≤ 100, adjusted for average rating |
 | `analysis/c5_upset_tests.py` | Claim 4 primary test: underdog and favorite win on the C3 sample |
-| `analysis/c5_bin_table.py` | Claim 4 descriptive outcome shares by gap bin (Figure 2 data) |
+| `analysis/c5_bin_table.py` | Claim 4 descriptive outcome shares by gap bin |
 | `analysis/c4_elo_scale.py`, `loto_c4_expected_score.py`, `c4_gap_restricted_bands.py` | Supplementary fractional-score predictability model, its leave-one-out and per-band checks |
 | **Robustness** | |
 | `analysis/robustness.py` | Leave-one-tournament-out for H1a, C2, the gradient and the supplementary interaction model |
 | **Figures** | |
-| `figures/figures.py` | `rating_accuracy_gradient_plot` (Figure 1), `outcome_stacked_bars` (Figure 2) |
+| `figures/figures.py` | `rating_accuracy_gradient_plot` (rating-accuracy-gradient scatter), `outcome_stacked_bars` (game outcomes, 100% stacked bars) |
 
 Claim 4 is computed by the `c5_*` files; the `c4_*` files hold the supplementary predictability models.
 

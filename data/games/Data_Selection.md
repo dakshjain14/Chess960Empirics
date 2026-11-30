@@ -25,7 +25,9 @@ How tournaments and games were selected for the Chess960-vs-standard-chess study
 
 ### 2.1 Standard events (TWIC ledger)
 
-Every OTB event in TWIC issues #1578–#1630 (covering the study period) and #1655 (a margin beyond it) is listed in `twic_event_classification.xlsx`, with its statistics computed from TWIC's weekly PGNs (game counts, `Games_2100_2399`, `Median_max`, etc.) and the rule that decided its status. `In_manifest = Yes` marks the events in the study.
+Every OTB event in TWIC issues #1578–#1630 (February 2025 – 2 February 2026, the full extent of the ledger) is listed in `twic_event_classification.xlsx`, with its statistics computed from TWIC's weekly PGNs (game counts, `Games_2100_2399`, `Median_max`, etc.) and the rule that decided its status. `In_manifest = Yes` marks the events in the study.
+
+Two standard rapid events enter through their 2026 editions rather than the 2025 editions the TWIC ledger above qualified — a deliberate decision, not an error: "ch-IND Rapid 2025" is the India National Rapid Chess Championship 2025-26 (11–12 March 2026), and the two "FIDE World Rapid Team" files are the FIDE World Team Rapid Chess Championship 2026 (Hong Kong, 17–19 June 2026). This is why the study period extends to June 2026 even though the TWIC ledger itself ends in February 2026; see the `Comment` column on these rows in `Standard_Manifest.xlsx` and `twic_event_classification.xlsx`.
 
 Selection uses TWIC's PGNs; while the game pgn which are analyzed for a selected event have come from the event's own platform (Lichess broadcast, chess-results.com, etc.), recorded in each manifest row's `Source` column.
 
@@ -50,7 +52,7 @@ Selection uses TWIC's PGNs; while the game pgn which are analyzed for a selected
 
 ## 2.2 Rebuilding the TWIC ledger
 
-`pipeline/ingest/twic_event_stats.py` recomputes the statistics columns of `twic_event_classification.xlsx` from TWIC weekly PGNs (theweekinchess.com, issues #1578–#1630 and #1655). It merges by event name, so the judgment columns (`Study_status`, `Rationale`, `In_manifest`, `Game Availability`, `Comment`, etc.) are kept; new events are left blank for review. TWIC PGNs have no `TimeControl` tag, so `Classification` is guessed from the event name and manually verified.
+`pipeline/ingest/twic_event_stats.py` recomputes the statistics columns of `twic_event_classification.xlsx` from TWIC weekly PGNs (theweekinchess.com, issues #1578–#1630). It merges by event name, so the judgment columns (`Study_status`, `Rationale`, `In_manifest`, `Game Availability`, `Comment`, etc.) are kept; new events are left blank for review. TWIC PGNs have no `TimeControl` tag, so `Classification` is guessed from the event name and manually verified.
 
 ```bash
 PYTHONPATH=. .venv-pipeline/bin/python pipeline/ingest/twic_event_stats.py \

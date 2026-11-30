@@ -1,0 +1,3 @@
+quantity,estimate,ci_lower,ci_upper,p_value,n_chess960_games,n_chess960_players
+otr_pooled_diff_pp,22.102839894087467,20.167355656737087,24.424236436214446,,897,64
+rating_accuracy_interaction_theta,0.02165022992073537,,,0.02018831559467588,959,64

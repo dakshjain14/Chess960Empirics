@@ -1,0 +1,8 @@
+player,format,corpus,n_games,mean_rating,band,otr_pct
+Nihal Sarin,classical,freestyle,6,2723.0,2700+,56.37662722064164
+Nihal Sarin,classical,standard,32,2695.4375,2600–2699,43.621107442903714
+Nihal Sarin,rapid,standard,32,2675.75,2600–2699,30.541535801379037
+"Carlsen, Magnus",classical,freestyle,25,2837.16,2700+,59.28785999156509
+"Carlsen, Magnus",classical,standard,8,2837.0,2700+,33.3858591653901
+"Carlsen, Magnus",rapid,freestyle,63,2823.126984126984,2700+,54.58713827543469
+"Carlsen, Magnus",rapid,standard,43,2818.1162790697676,2700+,33.95342269910391

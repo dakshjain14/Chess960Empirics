@@ -1,4 +1,4 @@
-"""fig1_gradient.py — abstract Figure 1: rating-accuracy-gradient.
+"""fig1_gradient.py — rating-accuracy-gradient.
 
 Thin driver for ``figures.rating_accuracy_gradient_plot``. Reads
 ``game_features.parquet`` and ``rating_accuracy_gradient_results.csv``

@@ -1,0 +1,10 @@
+field,metric,label,chess960_value,standard_value,difference,diff_ci_lower,diff_ci_upper,chess960_sd,standard_sd,time_control,robustness
+weissenhaus_rr,first_place_tied,a. Share of events with tied first place,0.2496,0.2674,-0.017800000000000038,-0.029699999999999976,-0.004997499999999965,,,rapid,elite_2500plus
+weissenhaus_rr,top_rated_wins_outright,b1. P(top-rated player wins outright),0.1617,0.1952,-0.0335,-0.04379999999999998,-0.021997500000000007,,,rapid,elite_2500plus
+weissenhaus_rr,top_rated_first_or_tied,b2. P(top-rated player finishes first or tied-first),0.2562,0.314,-0.05780000000000002,-0.0706025,-0.044997499999999996,,,rapid,elite_2500plus
+weissenhaus_rr,bottom_rated_top3,c. P(lowest-rated player finishes top 3),0.1413,0.1165,0.024800000000000003,0.015497499999999987,0.03370000000000001,,,rapid,elite_2500plus
+weissenhaus_rr,n_within_1_at_penultimate,"d1. Mean # players within 1.0 of leader, penultimate round",3.3801,3.7024,-0.3222999999999998,-0.37120499999999995,-0.2733899999999997,,,rapid,elite_2500plus
+weissenhaus_rr,n_within_05_at_penultimate,"d2. Mean # players within 0.5 of leader, penultimate round",2.2368,2.4053,-0.16849999999999987,-0.20540500000000003,-0.13240000000000007,,,rapid,elite_2500plus
+weissenhaus_rr,winner_score,e1. Mean winner's score,6.56625,6.38835,0.17790000000000017,0.1605500000000006,0.1947000000000001,0.6298300862137343,0.5893295152119907,rapid,elite_2500plus
+weissenhaus_rr,spread,e2. Mean score spread (winner - last),4.13,3.76595,0.36404999999999976,0.3371987499999997,0.39064999999999994,,,rapid,elite_2500plus
+weissenhaus_rr,draws_per_event,f. Mean draws per event,13.5128,19.6311,-6.1183,-6.2067,-6.031282499999998,,,rapid,elite_2500plus

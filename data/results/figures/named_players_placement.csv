@@ -1,0 +1,3 @@
+player,panel,tc_string,reason
+Nihal Sarin,classical,5400+30,">= 3 complete-clock games at 90+30 in both corpora (chess960=6, standard=26)"
+"Carlsen, Magnus",rapid,600+5,"classical 90+30 insufficient (chess960=25, standard=0); shared rapid control '600+5' has the most games with >=3 in both corpora (chess960=14, standard=16)"

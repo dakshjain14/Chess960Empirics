@@ -16,6 +16,7 @@ FREESTYLE_MANIFEST_PATH: Path = DATA_GAMES_DIR / "Freestyle" / "freestyle_manife
 STANDARD_MANIFEST_PATH: Path = DATA_GAMES_DIR / "Standard" / "Standard_Manifest.xlsx"
 PROCESSED_DIR: Path = REPO_ROOT / "data" / "processed"
 RESULTS_DIR: Path = REPO_ROOT / "data" / "results"
+REVIEW_CHECKS_DIR: Path = RESULTS_DIR / "review_checks"
 DATA_RATING_LISTS_DIR: Path = REPO_ROOT / "data" / "Rating_lists"
 UPDATED_RATINGS_DIR: Path = PROCESSED_DIR / "Updated_Ratings"
 UPDATED_TIME_DIR: Path = PROCESSED_DIR / "Updated_Time"
@@ -50,6 +51,15 @@ OKABE_ITO: dict[str, str] = {
     "blue": "#0072B2",
     "vermillion": "#D55E00",
     "reddish_purple": "#CC79A7",
+}
+
+# Game-outcome colours, shared by every outcome figure. Deliberately not the
+# corpus colours (vermillion = Chess960, blue = standard) so a colour never
+# means both a format and an outcome.
+OUTCOME_COLORS: dict[str, str] = {
+    "underdog_win": "#4D4D4D",   # dark grey
+    "draw": "#BDBDBD",           # light grey
+    "favourite_win": "#8E6BAF",  # mid purple
 }
 
 CORPUS_COLORS: dict[str, str] = {

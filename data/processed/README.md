@@ -37,5 +37,4 @@ Three intermediate PGN-tree stages of the correction/annotation pipeline,
 These are excluded because they're large, and each needs more than
 `data/games/` alone to regenerate — see root `README.md`'s "Reproducing
 the results" section for what's needed to rebuild
-them (FIDE rating-list data, a Stockfish 19 install, ~20 hours of
-engine-eval runtime).
+them (FIDE rating-list data and a Stockfish 19 install).

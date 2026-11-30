@@ -1,0 +1,11 @@
+player_name,fide_id,rating,rating_source,rating_month,event
+"Carlsen, Magnus",1503014,2833.0,classical_list,Feb25,WeissenhausRR.pgn
+"Caruana, Fabiano",2020009,2803.0,classical_list,Feb25,WeissenhausRR.pgn
+"Nakamura, Hikaru",2016192,2802.0,classical_list,Feb25,WeissenhausRR.pgn
+Gukesh D,46616543,2777.0,classical_list,Feb25,WeissenhausRR.pgn
+"Abdusattorov, Nodirbek",14204118,2766.0,classical_list,Feb25,WeissenhausRR.pgn
+"Firouzja, Alireza",12573981,2760.0,classical_list,Feb25,WeissenhausRR.pgn
+"Aronian, Levon",13300474,2745.0,classical_list,Feb25,WeissenhausRR.pgn
+"Keymer, Vincent",12940690,2731.0,classical_list,Feb25,WeissenhausRR.pgn
+"Fedoseev, Vladimir",24130737,2724.0,classical_list,Feb25,WeissenhausRR.pgn
+"Sindarov, Javokhir",14205483,2700.0,classical_list,Feb25,WeissenhausRR.pgn
